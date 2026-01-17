@@ -1,0 +1,4 @@
+{
+    "idf.portWin": "COM18",
+    "idf.flashType": "UART"
+}
